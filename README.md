@@ -39,19 +39,20 @@ To enable rapid prototyping and demonstration, this codebase utilizes a **Featur
 Ensure you have Python 3.8+ installed. Install the required stack via pip:
 ```bash
 pip install torch torchvision qiskit qiskit-machine-learning qiskit-aer pylatexenc matplotlib
+```
 
 2. Execution
 Run the provided Jupyter/Colab Notebook (Hybrid_QC_CNN_EuroSAT.ipynb). The notebook is divided into:
 
-Environment Setup & Library Orchestration
+(1)Environment Setup & Library Orchestration
 
-Quantum Neural Network (QNN) Definition
+(2)Quantum Neural Network (QNN) Definition
 
-Hybrid Model Assembly
+(3)Hybrid Model Assembly
 
-EuroSAT Data Pipeline & Pre-processing
+(4)EuroSAT Data Pipeline & Pre-processing
 
-Accelerated Hybrid Quantum Training Loop
+(5)Accelerated Hybrid Quantum Training Loop
 
 🔮 Future Roadmap
 Hardware Validation: Submit the trained circuit weights to an actual IBM Quantum backend (e.g., ibm_osaka or ibm_kyiv) via API to verify the model’s viability on physical NISQ devices.
