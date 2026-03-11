@@ -1,0 +1,7 @@
+torch
+torchvision
+qiskit
+qiskit-machine-learning
+qiskit-aer
+pylatexenc
+matplotlib
